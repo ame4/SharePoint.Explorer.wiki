@@ -9,4 +9,12 @@
 * JScriptSuite.dll 
 * JScriptSuite.JScriptLib.dll 
 * James.SharePoint.dll
+
 from [components catalog](http://jscriptsuite.com/Components/overview.aspx).
+
+**Quick Start**
+ 
+Insert WebPart in your WebPart Page and try SharePoint.Explorer directly (2017-10-08). 
+
+[Rawgit.SharePoint.Explorer.dwp](https://raw.githubusercontent.com/ame4/SharePoint.Explorer/master/SharePoint/Rawgit.SharePoint.Explorer.dwp)
+
