@@ -12,6 +12,8 @@
 
 from [components catalog](http://jscriptsuite.com/Components/overview.aspx).
 
+![](https://github.com/ame4/SharePoint.Explorer/blob/master/SharePoint/Home.png)
+
 **Quick Start**
  
 Insert WebPart in your WebPart Page and try SharePoint.Explorer directly (2017-10-08). 
