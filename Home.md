@@ -18,5 +18,5 @@ from [components catalog](http://jscriptsuite.com/Components/overview.aspx).
  
 Insert WebPart in your WebPart Page and try SharePoint.Explorer directly (2017-10-08). 
 
-[Rawgit.SharePoint.Explorer.dwp](https://raw.githubusercontent.com/ame4/SharePoint.Explorer/master/SharePoint/Rawgit.SharePoint.Explorer.dwp)
+[github.SharePoint.Explorer.dwp](https://ame4.github.io/SharePoint.Explorer/SharePoint/github.SharePoint.Explorer.dwp)
 
